@@ -26,9 +26,9 @@ ADD THE LINK HERE
 | `src/collect_corpus.ipynb` | corpus collection |
 | `evaluation/` | 20 queries and relevance grades |
 | `reports/` | evaluation report and per-query results |
-| `ai-logs/` | AI usage disclosure |
+| `ai-history/` | AI usage disclosure |
 
 ## Notes
-- Relevance grades were drafted by an AI assistant; see the report for details.
+- 87 grades were manually checked after running review code(2-3 changed). 
 - Queries with no meaningful match return "No papers found". Only English is supported.
-- Bonus: "Diversify results" applies diversity-aware re-ranking (MMR).
+- Bonus: "Diversify results" applies diversity-aware re-ranking using (MMR).
