@@ -11,7 +11,7 @@ Open http://localhost:7860 once the terminal shows the server is running.
 The first build downloads the libraries and models, so it takes a while.
 
 ## Demo video
-ADD THE LINK HERE
+https://drive.google.com/file/d/1IWWbJ6ught9DdHmxrIBrJsAQ6V0GyZfA/view?usp=sharing
 
 ## Evaluation report
 [reports/evaluation_report.pdf](reports/evaluation_report.pdf)
